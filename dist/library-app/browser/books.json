@@ -1,0 +1,94 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Кобзар",
+      "author": "Тарас Шевченко",
+      "category": "Українська література",
+      "year": 1840,
+      "description": "Вірші, що стали частиною української ідентичності.",
+      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg1BKNLgADvQAouq26elcujAKNmh6pQux7u8I07H5uog&s=10",
+      "stock": 7
+    },
+    {
+      "id": 2,
+      "title": "Маленький принц",
+      "author": "Антуан де Сент-Екзюпері",
+      "category": "Класика",
+      "year": 1943,
+      "description": "Філософська казка про дружбу, відповідальність і те, що справді важливо.",
+      "cover": "https://content2.rozetka.com.ua/goods/images/big/664118270.jpg",
+      "stock": 12
+    },
+    {
+      "id": 3,
+      "title": "Лісова школа",
+      "author": "Всеволод Нестайко",
+      "category": "Дитячі",
+      "year": 1973,
+      "description": "Весела історія про школу тварин у лісі.",
+      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_-lXg__5PT2KdcCe4u0oYUl2xjzWTNrQacwV6KZNxigC1b386YahFqLfo&s=10",
+      "stock": 9
+    },
+    {
+      "id": 4,
+      "title": "Захар Беркут",
+      "author": "Іван Франко",
+      "category": "Українська література",
+      "year": 1889,
+      "description": "Історична повість про боротьбу карпатських громад за волю.",
+      "cover": "https://placehold.co/400x300/198754/ffffff?text=Zakhar+Berkut",
+      "stock": 5
+    },
+    {
+      "id": 5,
+      "title": "Тигролови",
+      "author": "Іван Багряний",
+      "category": "Українська література",
+      "year": 1944,
+      "description": "Пригодницький роман про втечу з табору та шлях до волі.",
+      "cover": "https://placehold.co/400x300/0d6efd/ffffff?text=Tyhlolovy",
+      "stock": 4
+    },
+    {
+      "id": 6,
+      "title": "Дюна",
+      "author": "Френк Герберт",
+      "category": "Фантастика",
+      "year": 1965,
+      "description": "Епічна сага про пустельну планету, владу та пророцтво.",
+      "cover": "https://placehold.co/400x300/ffc107/212529?text=Dune",
+      "stock": 6
+    },
+    {
+      "id": 7,
+      "title": "Автостопом по Галактиці",
+      "author": "Дуглас Адамс",
+      "category": "Фантастика",
+      "year": 1979,
+      "description": "Гумористична подорож Всесвітом разом із Фордом Префектом.",
+      "cover": "https://placehold.co/400x300/6610f6/ffffff?text=Hitchhiker",
+      "stock": 8
+    },
+    {
+      "id": 8,
+      "title": "Чому ми брешемо",
+      "author": "Девід Макрей",
+      "category": "Документалістика",
+      "year": 2016,
+      "description": "Науковий погляд на брехню в повсякденному житті та політиці.",
+      "cover": "https://placehold.co/400x300/dc3545/ffffff?text=Lies",
+      "stock": 3
+    },
+    {
+      "id": 9,
+      "title": "Sapiens: Коротка історія людства",
+      "author": "Ювал Ной Харарі",
+      "category": "Документалістика",
+      "year": 2011,
+      "description": "Як Homo sapiens став домінуючим видом на планеті.",
+      "cover": "https://placehold.co/400x300/212529/ffffff?text=Sapiens",
+      "stock": 10
+    }
+  ]
+}

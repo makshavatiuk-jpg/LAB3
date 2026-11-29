@@ -1,0 +1,92 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.hero-bg {
+  background: linear-gradient(135deg, rgba(13, 110, 253, .10), rgba(255, 193, 7, .14));
+  border-radius: 1rem;
+}
+
+.cover-img {
+  object-position: center;
+  min-height: 180px;
+}
+
+.book-card .track-checkbox {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--bs-primary);
+  cursor: pointer;
+}
+
+.book-card:has(.track-checkbox:checked) {
+  box-shadow: 0 0 0 2px var(--bs-primary);
+}
+
+.faq-item {
+  border: 1px solid var(--bs-border-color);
+  border-radius: .75rem;
+  background-color: var(--bs-body-bg);
+  overflow: hidden;
+}
+
+.faq-item + .faq-item {
+  margin-top: .75rem;
+}
+
+.faq-question {
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question::after {
+  content: "\2b";
+  float: right;
+  color: var(--bs-primary);
+}
+
+.faq-item[open] .faq-question::after {
+  content: "\2212";
+}
+
+.faq-answer {
+  padding: 0 1.25rem 1.25rem;
+  color: var(--bs-secondary-color);
+}
+
+.favorite-row {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .75rem 1rem;
+  margin-bottom: .5rem;
+  border: 1px solid var(--bs-border-color);
+  border-left: 3px solid var(--bs-primary);
+  border-radius: .6rem;
+  background-color: var(--bs-body-bg);
+  word-break: break-word;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
